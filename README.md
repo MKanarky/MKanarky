@@ -9,6 +9,7 @@ I'm a third-year Computer Science student at Taylor's University, Malaysia, spec
 - **[CIFAR-10 Image Classifier](https://github.com/MKanarky/cifar10-residual-cnn)**: a residual neural network designed from scratch, 80.2% test accuracy. TensorFlow/Keras.
 - **[AquaSentinel](https://github.com/MKanarky/aquasentinel)**: a simulated IoT network that monitors water quality and raises alarms on its own. Team of five. Cisco Packet Tracer, Python.
 - **[Garbage Image Classifier](https://github.com/MKanarky/garbage-classifier)**: a neural network that sorts photos of waste into 10 recycling categories. Team project. TensorFlow/Keras.
+- **[CogniBank](https://github.com/MKanarky/cognibank)**: a banking chatbot that shows how it reached each answer. Team project. JavaScript.
 
 ## Tools I use
 
