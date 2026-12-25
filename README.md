@@ -11,7 +11,7 @@ I'm a third-year Computer Science student at Taylor's University, Malaysia, spec
 - **[Ask My Notes](https://github.com/MKanarky/ask-my-notes)**: a web app that answers questions from study notes and shows the source sentence. Python, Gemini API, FastAPI.
 - **[AquaSentinel](https://github.com/MKanarky/aquasentinel)**: a simulated IoT network that monitors water quality and raises alarms on its own. Team of five. Cisco Packet Tracer, Python.
 - **[Garbage Image Classifier](https://github.com/MKanarky/garbage-classifier)**: a neural network that sorts photos of waste into 10 recycling categories. Team project. TensorFlow/Keras.
-- **[CogniBank](https://github.com/MKanarky/cognibank)**: a banking chatbot that shows how it reached each answer. Team project. JavaScript.
+- **[CogniBank](https://github.com/MKanarky/cognibank)**: a banking chatbot that shows how it reached each answer. Individual project. JavaScript.
 
 ## Tools I use
 
